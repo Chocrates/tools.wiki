@@ -64,7 +64,7 @@
     * `git help <verb>`
     * `git <verb> --help`
     * `man git-<verb>`
-    * git <verb> -h`
+    * `git <verb> -h`
 * Working tree  is a single instance of a version checked out locally
 * Staging area is called the index and is a file in the .git repo with info about the next commit
 * `.git` directory contains metadata and the object database
