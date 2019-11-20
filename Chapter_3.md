@@ -54,3 +54,22 @@
 * `git clone -o <remote name>` will clone and name the remote instead of defaulting to _origin_
 * `git fetch <remote>` grabs the remote info, not necessarily only the origin
 * `git push <remote> <branch>`
+    * this is a shortcut for `git push <remote> refs/heads/<branch>:refs/heads/<branch>`
+* `git push <remote> <branch>:<branch>` does the same thing
+* `git config --global credential.helper cache` sets up caching for your https username/password
+* After a `git fetch <remote>` gets you a server branch, you don't necessarily have it locally
+    * You need to do a `git checkout -b <branch> origin/<branch>` to get a local editable branch
+* `git checkout -b <branch> <remote>/<branch>` sets up tracking against the remote
+* `git checkout --track <remote>/<branch>` is shorthand for this
+* Even better, `git checkout <branch>` automatically starts tracking if
+    * The local branch doesn't exist
+    * The local branch name exactly matches the remote branch name
+* `git branch -u <remote>/<branch>` sets up tracking for a local branch you are in
+* `@{u}` or '@{upstream}` is an alias to `<remote>/<branch>`
+    * For example `git merge @{u}` instead of `git merge origin/master`
+* `git branch -vv` lists all branches and their tracking
+* `git pull` is an alias to `git fetch; git merge`
+* `git push <remote> --delete <branch>` delete the branch from the remote . 
+
+## 6 - Rebasing
+* 
