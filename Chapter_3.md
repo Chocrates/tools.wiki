@@ -53,3 +53,4 @@
 * `<remote>/<reference>` refers to the remote reference, go figure
 * `git clone -o <remote name>` will clone and name the remote instead of defaulting to _origin_
 * `git fetch <remote>` grabs the remote info, not necessarily only the origin
+* `git push <remote> <branch>`
