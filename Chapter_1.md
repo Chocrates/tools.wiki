@@ -15,16 +15,16 @@
 * As a general rule git is only additive, it rarely will remove data
 * Git files are in one of 3 states:
     * Modified
-    ** Changed but not commited to the database
+        * Changed but not committed to the database
     * Staged
-    ** Marked the current state of the file to go in to a commit
-    * Commited
-    ** All marked changes have been saved to the local database
+        * Marked the current state of the file to go in to a commit
+    * Committed
+        * All marked changes have been saved to the local database
 * Working Tree
     * A single checkout of a version of the project
     * Decompressed to your file system on request
 * Staging area
-    * Techical name is Index
+    * Technical name is Index
     * A file in the .git repo that contains info on what is going into the next  commit
 * Git directory
     * Contains metadata and the object database
@@ -39,11 +39,11 @@
 
 ## 6 - First Time Setup
 * Git can be configured with the `git config` tool or written to the config files
-* Config files are heirarchical, taking the "closest" relavent config
-    * /etc/gitconfig
-    * ~/.gitconfig
-    * .git/config
-* git config --list --show-origin
+* Config files are hierarchical, taking the "closest" relevent config
+    * `/etc/gitconfig`
+    * `~/.gitconfig`
+    * .`git/config`
+* `git config --list --show-origin`
     * View all settings and which file they were derived from
 * Important things to set
     * user.name
@@ -52,11 +52,11 @@
 
 ## 7 - Getting Help
 * Three ways to get help
-    * git help <verb>
-    * git <verb> --help
-    * man git-<verb>
-    * git <verb> -h
-    ** short concise help text
+    * `git help <verb>`
+    * `git <verb> --help`
+    * `man git-<verb>`
+    * `git <verb> -h`
+        * short concise help text
 
 ## 8 - Summary
 * Useful commands from this chapter
