@@ -72,4 +72,31 @@
 * `git push <remote> --delete <branch>` delete the branch from the remote . 
 
 ## 6 - Rebasing
-* 
+* Rebasing allows you to take all of your commits from one branch and replay them on top of another branch
+* The simple example is when two branches have diverged, you can apply one branch on top of the other to get its history
+* Rebasing does not have a merge snapshot added to the history
+* `git rebase --onto <branch1> <branch2> <branch3>` 
+    * Rebases branch3's commits and the common commits from branch2 onto branch1
+    * Use case for this is if you branched a feature branch off of master, then branched a feature branch off of the feature branch, and only want the second feature branch onto master (which will need to take any commits in the first feature branch with it)
+    * This will allow the first feature branch to stay separate as much as possible while getting the second feature branch onto master
+* `git rebase <base branch> <feature branch>` replays the feature branch onto the base branch
+* Only rebase local work, work that is pushed to the server and used by collaborators shouldn't be rebased, it gets ugly
+* `git pull --rebase` will automatically try and fix when a collaborator has rebased your commits
+* Rebase rewrites history, Merge shows exactly what happened.  Up to your team to decide what you want your history to show (where rebasing is applicable)
+
+## 7 - Summary
+* Useful Commands
+    *  git checkout -b <branch_name>`
+    * `git branch <branch_name>`
+    * `git checkout <branch_name>`
+    * `git log --decorate --graph`
+    * `git merge <branch>`
+    * `git branch -d <branch name>`
+    * `git branch`
+    * `git branch <--merged|--no-merged> <branch name>`
+    * `git ls-remote <remote>`
+    * `git fetch <remote>`
+    * `git push <remote> <branch>`
+    * `git merge @{u}`
+    * `git rebase --onto <branch1> <branch2> <branch3>`
+
