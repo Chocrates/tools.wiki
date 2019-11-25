@@ -41,4 +41,11 @@
     * `git config --global rerere.enabled true`
     * Automatically fixes merge conflicts if they have been seen before
 * `git describe` gives you a readable name with the partial commit and the most recent tag
-* `git shortlog` gets you a short changelist
+* `git shortlog` gets you a short changelist  
+
+## Summary
+* Useful commands
+    * `git diff --check`
+    * `git config --global rerere.enabled true`
+    * `git describe`
+    * `git shortlog`
