@@ -37,4 +37,8 @@
 ## 3 - Maintaining a Project
 * Use feature branches for most work
 * These can be used to work together with other devs on the team if they are pushed to the remote or if the other team members add you as a remote  
-* 
+* RERERE
+    * `git config --global rerere.enabled true`
+    * Automatically fixes merge conflicts if they have been seen before
+* `git describe` gives you a readable name with the partial commit and the most recent tag
+* `git shortlog` gets you a short changelist
