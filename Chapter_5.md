@@ -20,4 +20,21 @@
 * Each commit or branch should be for a single issue  
 
 ### Small Teams  
+* Fetch/Merge before you try to push. Done  
+
+### Private Managed Team  
+* Use collaboration branches to work with team members on features  
+* Most people don't need merge access to master, can be relegated to only an integrator or to PR's with reviews  
+
+### Forked Public Project 
+* `git request-pull` will generate a pull request that can be emailed  
+* Using GitHub's PR mechanism is easier  
+
+### Public Project Over Email
+* Create a patch and email it to the maintainers  
+* They usually have a standard set of practices to use when emailing and it will change by project  
+
+## 3 - Maintaining a Project
+* Use feature branches for most work
+* These can be used to work together with other devs on the team if they are pushed to the remote or if the other team members add you as a remote  
 * 
