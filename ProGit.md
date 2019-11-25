@@ -3,3 +3,5 @@
 * [Chapter 3](Chapter_3)
 * [Chapter 4](Chapter_4) 
 * [Chapter 5](Chapter_5)
+* [Chapter 6](Chapter_6)
+* [Chapter 7](Chapter_7)
