@@ -15,4 +15,5 @@
 * `<commit>^<n>` means the nth parent of the commit
 * `<commit>~<n>` means the nth parent of the parent, so HEAD~2 would be the grandparent
 * `<branch>..<branch>` shows you the range of commits in one branch but not the other
-* 
+* `^<branch>` and `--not <branch>`  allow you to specify multiple branches and trim out any you don't want  
+* `<branch>...<branch>` indicates all commits that are in either branch but not in both  
