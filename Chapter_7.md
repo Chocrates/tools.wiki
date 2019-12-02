@@ -17,3 +17,20 @@
 * `<branch>..<branch>` shows you the range of commits in one branch but not the other
 * `^<branch>` and `--not <branch>`  allow you to specify multiple branches and trim out any you don't want  
 * `<branch>...<branch>` indicates all commits that are in either branch but not in both  
+
+## 2 - Interactive Staging  
+* `git add -i` enters interactive staging 
+    * Allows you to unstage changes
+    * `p` allows you to stage or unstage parts of a file   
+
+## 3 - Stashing and Cleaning
+* Stashing allows you to save dirty workspaces when context switching  
+* `git stash --keep-index`  stashes and leaves the changes locally I guess?  
+* `git stash -u` saves untracked files into the stash as well  
+* `git stash --patch` lets you interactively decide what to stash   
+* `git stash branch <branch name>` creates a new branch from the stashed changes  
+* `git clean` removes EVERYTHING from your working directory that isn't tracked  
+* `git stash --all` moves everything in your working directory into the stash, safer than clean usually 
+
+## 4 - Signing your work  
+*  
