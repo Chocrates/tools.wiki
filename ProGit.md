@@ -5,3 +5,4 @@
 * [Chapter 5](Chapter_5)
 * [Chapter 6](Chapter_6)
 * [Chapter 7](Chapter_7)
+* [Chapter 8](Chapter_8)
