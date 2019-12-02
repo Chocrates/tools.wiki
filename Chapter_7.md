@@ -33,4 +33,76 @@
 * `git stash --all` moves everything in your working directory into the stash, safer than clean usually 
 
 ## 4 - Signing your work  
-*  
+*  Can use GPG to sign your work
+* `gpg --gen-key`
+* `git config --global user.signingkey <key>`
+* `git tag -s`
+* `git commit -S`
+
+## 5 - Searching 
+* Git grep allows you to search through the trees 
+* `git grep <search term`
+* Log searching with `-L` lets you search for changes in a function  
+* `git log -L :<funnction name>:<path>`
+
+## 6 - Rewriting History  
+* `git commit --ammend` lets you redo a commit  
+* `git rebase -i HEAD~<n>`  lets you rebuild the last n commits  
+* `git filter-branch (--tree-filter|--commit-filter)`  lets you fix commit or file data in all of history (IE change the email in all commits or remove a password file from all commits) 
+
+## 7 - Rest  
+* `reset --soft` Changes Head to the desired commit  
+* `reset --mixed` is the default it sets HEAD to the desired commit and the index to the desired commit  
+* `reset --hard` does the above two as well as gets rid of your working directory and it cant be recovered  
+* Resetting a file skips the head changes 
+
+## 8 - Advanced merging  
+* `git merge --abort` cancels a merge  
+* ```
+$ git show :1:hello.rb > hello.common.rb
+$ git show :2:hello.rb > hello.ours.rb
+$ git show :3:hello.rb > hello.theirs.rb  
+``` 
+Will get the 3 merge artifacts for you  
+* `git merge-file ours common theirs > file` will merge them back together which you can commit to fix your merge  
+* `git diff (--theirs|--ours)` lets you see specific diffs  
+* `git checkout --conflict=diff3` lets you pick the different conflict markers  
+* `git config --global merge.conflictstyle diff3` makes it permanent  
+ 
+## 9 - Rerere 
+* Allows you to save merge resolutions  
+* Workflow seems to be this   
+    * Periodically merge master into a long lived branch  
+    * Resolve conflicts and save them with rerere somehow   
+    * revert changes in your branch   
+    * Some time in the future merge cleanly  
+* `git config --global rerere.enabled true`  
+
+## 10 - Debugging with Git
+* `git blame` lets you annotate source files for the author of a particular line  
+* `git bisect` is an interactive tool that will let you binary search through commits to determine when the file broke 
+
+## 11 - Submodules  
+* Submodules are distinct git repos within a repo such as a library 
+
+## 12 - Bundling  
+* Lets you bundle your entire push into a single binary that you can share   
+* `git bundle create`   
+
+## 13 - Replace  
+* Allows you to essentially symlink a commit  
+* Can't truly delete a git object but this allows you to pretend  
+* Use case was to truncate history on a new repo and store the old history in a history repo  
+ 
+## 14 - Credential Storage  
+* Allows you to cache or store or use your OS keychain  
+* Uses a global config as youd expect  
+* If you store it without the keychain then it is in a plaintext file in your home directory  
+
+## 15 - Summary 
+* Useful Commands 
+    * `git log --abbrev-commit --pretty=oneline`
+    * `git rev-parse <branch>` 
+    * `git reflog`
+    * `git commit --ammend`
+    * `git merge --abort`
