@@ -64,4 +64,30 @@
 ### 1 - Dumb Protocol 
 * Used by a clone without auth 
 * Uses the `info/refs` file which is created with the `post-receive` hook  
-* 
+* Uses basic HTTP  
+
+### 2 - Smart Protocol 
+* `send-pack` and `receive-pack` are used to work with the smart protocol to upload data
+    * Work over SSH  
+* `fetch-pack` and `upload-pack` are used to download data  
+
+## 7 - Maintenance and Data Recovery  
+### 1 - Maintenance  
+* `git gc --auto` only does anything when you have a lot of loose files or packs  
+    * Configurable but around 7k loose files or 50 packs  
+* `gc` will pack up loose files into a pack  
+
+### 2 - Data Recovery 
+* `git reflog` records what HEAD has pointed to  
+* You can use this to find the lost commit hash 
+* `git branch <name> <hash you want to save>` will create a branch pointing to your lost commits  
+* `git fsck --full` will show you all dangling objects if you for instance lost your reflog
+    * This probably implies that if you do a gc you will lose your data, that you have already gone out of your way to lose
+
+### 3 - Removing Objects
+* You can use `filter-branch` to rewrite history by `git rm`'ing the file you want gone  
+* Will have to inspect packs to find the sha1 of the file you care about and then find the commits that touched the file and then work backward from there  
+
+## 8 - Environment Variables  
+* Not super useful right now, but bookmark the page for when it comes in handy  
+* The Debugging env vars are going to be great  
