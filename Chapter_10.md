@@ -61,4 +61,7 @@
 * You can use the refspec to delete stuff on origin if you want, by leaving off the source
 
 ## 6 - Transfer Protocols  
+### 1 - Dumb Protocol 
+* Used by a clone without auth 
+* Uses the `info/refs` file which is created with the `post-receive` hook  
 * 
